@@ -1,6 +1,6 @@
 import type { HTMLAttributes, ReactNode } from 'react'
 
-import { cn } from './utils'
+import { cn } from '../ui/utils'
 
 type CardProps = HTMLAttributes<HTMLDivElement> & {
   children: ReactNode

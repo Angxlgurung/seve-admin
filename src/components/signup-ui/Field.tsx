@@ -1,6 +1,6 @@
 import type { HTMLAttributes, LabelHTMLAttributes, ReactNode } from 'react'
 
-import { cn } from './utils'
+import { cn } from '../ui/utils'
 
 export function Label({
   className,

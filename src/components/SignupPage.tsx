@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import type { FormEvent } from 'react'
 
-import { Button, Checkbox, Field, Input, Label } from './ui'
+import { Button, Checkbox, Field, Input, Label } from './signup-ui'
+import '../signup.css'
 
 export function SignupPage() {
   const [name, setName] = useState('')
